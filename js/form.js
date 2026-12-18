@@ -1,6 +1,6 @@
 // Contact form -> Google Apps Script web app (appends a row to the Google Sheet).
 // Replace with your Apps Script /exec URL (or a proxy URL in front of it).
-const CONTACT_URL = 'https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec';
+const CONTACT_URL = 'https://script.google.com/macros/s/AKfycbxmYFQpPJh5WU_RcFQurvjAhInrf4hPqz7wGiTvyACksBTL4HRzwZr6Cd1L3hn34Axi/exec';
 
 const contactForm = document.getElementById('contactForm');
 const submitBtn = contactForm.querySelector('button[type="submit"]');
